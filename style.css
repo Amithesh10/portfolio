@@ -728,3 +728,12 @@ h1 em { background:var(--grad); -webkit-background-clip:text; background-clip:te
   .float-badge.b3 { right:16px; }
 }
 @media (prefers-reduced-motion:reduce) { .float-badge, .caret { animation:none; } }
+
+/* ---------- Grouped certifications ---------- */
+.cert-groups { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; align-items:start; }
+.cert-group { display:flex; flex-direction:column; gap:10px; }
+.cert-group h3 { font-family:var(--font-display); font-size:1.02rem; margin:0 0 4px; display:flex; justify-content:space-between; align-items:center; gap:8px; }
+.cert-group h3 span { font-family:var(--font-mono); font-size:.72rem; color:#fff; background:var(--night); border-radius:99px; padding:3px 10px; }
+.cert-item small { font-family:var(--font-mono); font-size:.68rem; font-weight:400; line-height:1.5; color:var(--ink-soft); }
+@media (max-width:900px) { .cert-groups { grid-template-columns:repeat(2,1fr); } }
+@media (max-width:620px) { .cert-groups { grid-template-columns:1fr; gap:24px; } }
