@@ -37,7 +37,7 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
     });
   }, { threshold: 0.1 });
 
-  document.querySelectorAll('.skill-card, .timeline-item, .project-card, .cert-item, .about-box, .contact-card')
+  document.querySelectorAll('.skill-card, .timeline-item, .project-card, .cert-feature, .cert-group, .about-box, .contact-card')
     .forEach(el => { el.classList.add('reveal'); observer.observe(el); });
 }
 
@@ -59,7 +59,7 @@ if (typed && !reduceMotion) {
 }
 
 /* Spotlight follows the pointer */
-document.querySelectorAll('.skill-card, .cert-item').forEach(card => {
+document.querySelectorAll('.skill-card').forEach(card => {
   card.addEventListener('pointermove', e => {
     const box = card.getBoundingClientRect();
     card.style.setProperty('--x', `${e.clientX - box.left}px`);
