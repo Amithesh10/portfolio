@@ -12,6 +12,7 @@
 </head>
 <body>
 
+  <div class="progress" id="progress" aria-hidden="true"></div>
   <div class="grid-overlay" aria-hidden="true"></div>
 
   <header class="header">
@@ -62,15 +63,17 @@
           <circle class="plot-pt pt-1" cx="110" cy="330" r="5"/>
           <circle class="plot-pt pt-2" cx="230" cy="195" r="5"/>
           <circle class="plot-pt pt-3" cx="350" cy="80" r="6"/>
-          <text x="118" y="325" class="plot-label">CV</text>
-          <text x="238" y="190" class="plot-label">RAG</text>
-          <text x="358" y="76" class="plot-label">ML / DL</text>
+          <text x="100" y="312" class="plot-label">CV</text>
+          <text x="200" y="184" class="plot-label">RAG</text>
+          <text x="290" y="66" class="plot-label">ML / DL</text>
           <text x="40" y="395" class="axis-label">epoch →</text>
           <text x="14" y="200" class="axis-label axis-label-y" transform="rotate(-90 14 200)">accuracy →</text>
         </svg>
         <span class="plot-caption">fig. 1 — career trajectory, n=6 projects</span>
       </div>
     </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Python</span><span>SQL</span><span>Machine Learning</span><span>Deep Learning</span><span>Computer Vision</span><span>Generative AI</span><span>RAG</span><span>Power BI</span><span>PostgreSQL</span><span>Amazon S3</span><span>Web Scraping</span><span>Python</span><span>SQL</span><span>Machine Learning</span><span>Deep Learning</span><span>Computer Vision</span><span>Generative AI</span><span>RAG</span><span>Power BI</span><span>PostgreSQL</span><span>Amazon S3</span><span>Web Scraping</span></div></div>
 
     <section id="about" class="section container">
       <div class="section-head">
@@ -103,42 +106,42 @@
         <div class="skill-card">
           <span class="skill-tag">lang</span>
           <h3>Programming &amp; Scraping</h3>
-          <p>Python, SQL, Web Scraping, Requests, BeautifulSoup, Selenium</p>
+          <ul class="chips"><li>Python</li><li>SQL</li><li>Web Scraping</li><li>Requests</li><li>BeautifulSoup</li><li>Selenium</li></ul>
         </div>
         <div class="skill-card">
           <span class="skill-tag">core</span>
           <h3>Data Science</h3>
-          <p>Pandas, NumPy, Scikit-learn, EDA, Data Preprocessing, Feature Engineering</p>
+          <ul class="chips"><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>EDA</li><li>Data Preprocessing</li><li>Feature Engineering</li></ul>
         </div>
         <div class="skill-card">
           <span class="skill-tag">core</span>
           <h3>Machine Learning</h3>
-          <p>Regression, Classification, Clustering, Ensemble Learning, Model Evaluation</p>
+          <ul class="chips"><li>Regression</li><li>Classification</li><li>Clustering</li><li>Ensemble Learning</li><li>Model Evaluation</li></ul>
         </div>
         <div class="skill-card">
           <span class="skill-tag">core</span>
           <h3>Deep Learning</h3>
-          <p>TensorFlow, Keras, CNN, Transfer Learning, Neural Networks</p>
+          <ul class="chips"><li>TensorFlow</li><li>Keras</li><li>CNN</li><li>Transfer Learning</li><li>Neural Networks</li></ul>
         </div>
         <div class="skill-card">
           <span class="skill-tag">applied</span>
           <h3>Computer Vision</h3>
-          <p>OpenCV, MediaPipe, YOLOv8, OCR, Face Mesh</p>
+          <ul class="chips"><li>OpenCV</li><li>MediaPipe</li><li>YOLOv8</li><li>OCR</li><li>Face Mesh</li></ul>
         </div>
         <div class="skill-card">
           <span class="skill-tag">applied</span>
           <h3>Generative AI</h3>
-          <p>LangChain, RAG, Ollama, AI Agents, LLM Applications</p>
+          <ul class="chips"><li>LangChain</li><li>RAG</li><li>Ollama</li><li>AI Agents</li><li>LLM Applications</li></ul>
         </div>
         <div class="skill-card">
           <span class="skill-tag">insight</span>
           <h3>Data Analytics</h3>
-          <p>Power BI, DAX, Excel, Dashboard Development, Data Visualization</p>
+          <ul class="chips"><li>Power BI</li><li>DAX</li><li>Excel</li><li>Dashboard Development</li><li>Data Visualization</li></ul>
         </div>
         <div class="skill-card">
           <span class="skill-tag">tools</span>
           <h3>Tooling &amp; Databases</h3>
-          <p>Jupyter Notebook, Google Colab, VS Code, Git, MySQL, PostgreSQL, Amazon S3</p>
+          <ul class="chips"><li>Jupyter Notebook</li><li>Google Colab</li><li>VS Code</li><li>Git</li><li>MySQL</li><li>PostgreSQL</li><li>Amazon S3</li></ul>
         </div>
       </div>
     </section>
@@ -187,7 +190,7 @@
           <h2>Featured work, with live demos</h2>
         </div>
       </div>
-      <p class="section-note">Each card links to GitHub and a live demo. Demo placeholders should be swapped for real links after deploying on Streamlit Cloud, Hugging Face Spaces, Render, or Power BI Service.</p>
+      <p class="section-note">Explore the code on GitHub or try each project live.</p>
       <div class="projects-grid">
         <article class="project-card">
           <span class="project-idx">01</span>
