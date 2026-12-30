@@ -687,3 +687,44 @@ h1 em { background:var(--grad); -webkit-background-clip:text; background-clip:te
 
 @media (max-width:620px) { .hero-meta { gap:12px; justify-content:space-between; flex-wrap:nowrap; } .meta-label { font-size:.6rem; } }
 #about { border-top:0; }
+
+/* ---------- Second polish pass ---------- */
+.role-line { font-family:var(--font-mono); font-size:1.05rem; color:var(--violet); font-weight:600; margin:0 0 14px; min-height:1.5em; }
+.caret { display:inline-block; width:8px; height:1.1em; margin-left:3px; vertical-align:-.18em; background:var(--rust); animation:pulse 1s steps(1) infinite; }
+
+.hero-plot { position:relative; }
+.float-badge { position:absolute; font-family:var(--font-mono); font-size:.75rem; font-weight:600; color:#fff; padding:8px 14px; border-radius:99px; box-shadow:0 12px 22px -10px rgba(22,20,15,.45); animation:float 5s ease-in-out infinite; }
+.float-badge.b1 { background:var(--violet); top:-14px; left:24px; }
+.float-badge.b2 { background:var(--teal); top:52%; right:-12px; animation-delay:-1.6s; }
+.float-badge.b3 { background:var(--rust); bottom:-14px; right:28px; animation-delay:-3.2s; }
+@keyframes float { 50% { transform:translateY(-9px); } }
+
+.section-head h2::after { content:""; display:block; width:56px; height:4px; border-radius:9px; margin-top:10px; background:var(--grad); }
+
+.project-art { margin:-28px -24px 20px; height:120px; display:grid; place-items:center;
+  background-color:var(--accent);
+  background-image:radial-gradient(rgba(255,255,255,.22) 1.2px,transparent 1.4px),linear-gradient(135deg,transparent,rgba(20,18,43,.6));
+  background-size:16px 16px,100% 100%; }
+.project-art svg { width:130px; fill:none; stroke:#fff; stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round; transition:transform .35s; }
+.project-card:hover .project-art svg { transform:scale(1.12); }
+.project-card::before { display:none; }
+.project-card .project-idx { top:12px; right:16px; color:#fff; opacity:.9; }
+.project-card h3 { margin-right:0; }
+.project-card-cta::before { display:block; }
+
+/* pointer spotlight */
+.skill-card, .cert-item { background-image:radial-gradient(220px circle at var(--x,-300px) var(--y,-300px),rgba(91,61,245,.11),transparent 70%); }
+
+.nav-links a.current:not(.nav-cta) { color:var(--rust); text-decoration:underline; text-underline-offset:8px; text-decoration-thickness:2px; }
+.nav-cta { border-radius:99px; background:var(--night); }
+
+.to-top { position:fixed; right:18px; bottom:18px; z-index:40; width:46px; height:46px; border-radius:50%; display:grid; place-items:center; background:var(--grad); color:#fff; font-size:1.2rem; box-shadow:0 12px 24px -8px rgba(91,61,245,.6); opacity:0; visibility:hidden; transition:opacity .25s,visibility .25s; }
+.to-top.show { opacity:1; visibility:visible; }
+
+@media (max-width:620px) {
+  .project-art { margin:-22px -22px 18px; }
+  .float-badge { font-size:.66rem; padding:6px 10px; }
+  .float-badge.b2 { right:-4px; }
+  .float-badge.b3 { right:16px; }
+}
+@media (prefers-reduced-motion:reduce) { .float-badge, .caret { animation:none; } }
