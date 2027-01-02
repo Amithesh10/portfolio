@@ -754,4 +754,3 @@ h1 em { background:var(--grad); -webkit-background-clip:text; background-clip:te
 .cert-group li { display:flex; flex-direction:column; gap:4px; padding:12px 0; border-top:1px solid var(--line-soft); font-size:.9rem; font-weight:500; line-height:1.4; }
 @media (max-width:900px) { .cert-featured { grid-template-columns:1fr; } .cert-groups { grid-template-columns:repeat(2,1fr); } }
 @media (max-width:620px) { .cert-groups { grid-template-columns:1fr; } .cert-group h3 { min-height:0; } .cert-feature { flex-direction:column; gap:14px; padding:22px; } }
-.cert-link { font-family:var(--font-mono); font-size:.72rem; color:var(--violet); text-decoration:underline; text-underline-offset:3px; }
